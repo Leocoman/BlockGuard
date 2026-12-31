@@ -1,8 +1,12 @@
 # BlockGuard — AI-Powered Blockchain Fraud Detection
 
-\<p align="center">   \<strong>Intelligent Cryptocurrency Transaction Analysis Using Machine Learning and Blockchain Technology\</strong> \</p>
+**Intelligent Cryptocurrency Transaction Analysis Using Machine Learning and Blockchain Technology**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11-blue?logo=python](https://img.shields.io/badge/Python-3.11-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)" />   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?logo=react](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)" />   \<img src="[https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker)" />   \<img src="[https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum](https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)
+![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker)
+![Ethereum](https://img.shields.io/badge/Ethereum-Sepolia-627EEA?logo=ethereum)
 
 ## 1. Overview
 
