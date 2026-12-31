@@ -311,7 +311,7 @@ BlockGuard was developed as an academic and engineering project combining:
 
 **Project:** BlockGuard — AI-Powered Blockchain Fraud Detection
 Leonardo Bernardo Comendala
-**Repository:** YOUR_GITHUB_REPOSITORY_URL
+**Repository:** https://github.com/Leocoman/BlockGuard/
 
 ---
 
