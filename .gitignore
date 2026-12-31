@@ -1,0 +1,25 @@
+frontend/node_modules/
+.env
+backend/data/elliptic_txs_features.csvgit
+# Python virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local datasets, trained models and databases
+backend/data/
+backend/models/
+backend/database/
+*.db
+*.sqlite3
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
